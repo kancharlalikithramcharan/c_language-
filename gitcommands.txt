@@ -1,0 +1,22 @@
+Microsoft Windows [Version 10.0.19045.6466]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\ramka>cd C:\Users\ramka\Documents\Practise\c_language-
+
+C:\Users\ramka\Documents\Practise\c_language->git add .
+
+C:\Users\ramka\Documents\Practise\c_language->git commit -m "file34"
+[main 13830af] file34
+ 1 file changed, 8 insertions(+)
+ create mode 100644 file34.c
+
+C:\Users\ramka\Documents\Practise\c_language->git push origin main
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (2/2), 234 bytes | 234.00 KiB/s, done.
+Total 2 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/kancharlalikithramcharan/c_language-.git
+   6a11305..13830af  main -> main
